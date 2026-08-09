@@ -1,0 +1,3 @@
+﻿classification,message_id,sender,subject,summary,requested_action
+Public,MSG-001,operations@example.fake,"Schedule update","Fictional outage drill timing changed.","Confirm attendee list"
+Public,MSG-002,finance@example.fake,"Budget checkpoint","Fictional cost center needs revised assumptions.","Draft response with next steps"
