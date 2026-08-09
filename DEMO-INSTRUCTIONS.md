@@ -86,3 +86,12 @@ Summarize this email thread, identify commitments, and draft a concise response 
 ## Cleanup
 
 Remove any local copies of presenter-provided PPTX files if they contain non-public delivery materials. Keep this repository public-safe only.
+
+## GitHub download links
+
+- [Repository README](https://github.com/AndrewConniff/copilot-energy-gcc-outlook/blob/main/README.md)
+- [Manifest](https://github.com/AndrewConniff/copilot-energy-gcc-outlook/blob/main/manifest.json)
+- [AI content declaration](https://github.com/AndrewConniff/copilot-energy-gcc-outlook/blob/main/AI-CONTENT-DECLARATION.md)
+- [PPTX drop instructions](https://github.com/AndrewConniff/copilot-energy-gcc-outlook/blob/main/artifacts/PPTX-DROP-INSTRUCTIONS.md)
+- [Environment checklist](https://github.com/AndrewConniff/copilot-energy-gcc-outlook/blob/main/setup/environment-checklist.md)
+
