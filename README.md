@@ -26,7 +26,6 @@ Do **not** show live Copilot in a GCC tenant where Microsoft 365 Copilot is unav
 | [artifacts/work-documents/outlook-readiness-workbook.xlsx](artifacts/work-documents/outlook-readiness-workbook.xlsx) | Industry-specific Excel workbook |
 | [artifacts/work-documents/outlook-executive-briefing.pptx](artifacts/work-documents/outlook-executive-briefing.pptx) | Industry-specific PowerPoint source deck |
 | [4018-outlook/README.md](4018-outlook/README.md) | Delivery-specific run sheet |
-| [prompts/outlook-prompts.md](prompts/outlook-prompts.md) | Copy/paste prompt set |
 | [AI-CONTENT-DECLARATION.md](AI-CONTENT-DECLARATION.md) | AI transparency declaration |
 | [manifest.json](manifest.json) | Artifact manifest and provenance metadata |
 
